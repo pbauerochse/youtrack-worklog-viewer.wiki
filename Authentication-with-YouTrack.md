@@ -9,9 +9,9 @@ For authentication with YouTrack you have two options available:
 
 The easiest way to setup authentication is to use the REST API method: you just need the URL to your YouTrack instance, your YouTrack username and your password. That's it!
 
-* YouTrack URL - This is where your YouTrack instance is installed. Example: If you can access your YouTrack dashboard via `https://issues.mycompany.com/dashboard` then you need to enter `https://issues.mycompany.com` into this field
-* Username - This is your personal YouTrack login. Make sure this value is set to the **exact** value, that you can see in your YouTrack user profile under "Login"
-* Password - This is your personal YouTrack password
+* **YouTrack URL** - This is where your YouTrack instance is installed. Example: If you can access your YouTrack dashboard via `https://issues.mycompany.com/dashboard` then you need to enter `https://issues.mycompany.com` into this field
+* **Username** - This is your personal YouTrack login. Make sure this value is set to the **exact** value, that you can see in your YouTrack user profile under "Login"
+* **Password** - This is your personal YouTrack password
 
 ## OAuth2
 
