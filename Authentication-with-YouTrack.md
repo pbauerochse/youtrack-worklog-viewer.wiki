@@ -24,7 +24,7 @@ Login to the YouTrack Hub. This is the service which get's installed in the back
 
 If you (or your administrator) downloaded and installed YouTrack yourself, then the Hub can usually be found by pointing your browser to `<YourYouTrackBaseUrl>/hub` (e.g. if your YouTrack dashboard can be accessed with `https://issues.mycompany.com/dashboard` then your Hub URL most likely is `https://issues.mycompany.com/hub`).
 
-If you signed up for a JetBrains hosted YouTrack plan, your Hub URL might be a little different: If you can access your dashboard via `http://mycompany.myjetbrains.com/youtrack/dashboard` then your Hub URL is most likely something along `http://worklog-test.myjetbrains.com/hub`.
+If you signed up for a JetBrains hosted YouTrack plan, your Hub URL might be a little different: If you can access your dashboard via `http://mycompany.myjetbrains.com/youtrack/dashboard` then your Hub URL is most likely something along `http://mycompany.myjetbrains.com/hub`.
 
 Once you opened the Hub web-interface click on "More settings" and then "Services" in the top navigation.
 
