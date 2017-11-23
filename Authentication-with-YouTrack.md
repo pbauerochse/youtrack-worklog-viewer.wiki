@@ -6,7 +6,7 @@ The following settings are required:
 |------|-----------|
 |**YouTrack URL**|This is where your YouTrack instance is installed. Example: If you can access your YouTrack dashboard via `https://issues.mycompany.com/dashboard` then you need to enter `https://issues.mycompany.com` into this field|
 |**YouTrack Version**|YouTrack has changed quite a few bits in version 2017.4. This settings determines, whether the Worklog Viewer uses the older version, or the newest version of the endpoints. This setting also affects the available authentication methods|
-|**YouTrack Authentication Method**|This setting determines, how the YouTrack Worklog Viewer authenticates on your behalf with YouTrack. This is required to retrieve the data from YouTrack. Please see the sections below on details about the authentication methods|
+|**YouTrack Authentication Method**|This setting determines, how the YouTrack Worklog Viewer authenticates with YouTrack on your behalf. This is required to retrieve the data from YouTrack. Please see the sections below on details about the authentication methods|
 |**Username**|Your YouTrack username. This field might be used in the authentication methods, and is required to distinguish your own worklogs from those of your coworkers. Make sure this value is set to the **exact** value, that you can see in your YouTrack user profile under "Login"|
 
 Depending on which YouTrack version and Authentication method you choose, additional required fields will appear
