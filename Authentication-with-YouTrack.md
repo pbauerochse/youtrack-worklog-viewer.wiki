@@ -1,13 +1,26 @@
 # Authenticating with your YouTrack instance
 
-For authentication with YouTrack you have two options available:
+For the worklog viewer to retrieve the worklog items, it needs to authenticate against the YouTrack services on your behalf. Prior to YouTrack Version 2017.3, you had the choice of all three supported authentication methods.
 
-* login using the REST API
-* login using OAuth2 authentication
+Starting from 2017.4, only Permanent Token authentication is supported anymore.
 
-## REST API
+|Method|YT Version <= 2017.3|YT Version >= 2017.4|Description|
+|------|--------------------|--------------------|-----------|
+|API Login / Cookie|yes|no|Requires your username and password to authenticate. After authenticating once, only the returned cookie is used to authenticate in further requests|
+|OAuth2|yes|not tested|Requires your username and password, as well as a service secret and service id to authenticate. Also requires you, to perform additional configuration in your YouTrack instance|
+|Permanent Token|in newer versions|yes|Requires you to generate a token in YouTrack, which then will be used to authenticate. No other password required|
 
-The easiest way to setup authentication is to use the REST API method: you just need the URL to your YouTrack instance, your YouTrack username and your password. That's it!
+Permanent token is **required** for YouTrack versions 2017.4 or newer and is also the preferred authentication method for all versions, that support it, because it does not require you to enter your password. To authenticate with YouTrack, the username is also not required with permanent token authentication, but it is needed to determine the own worklogs.
+
+## Permanent Token
+This is the preferred method of authentication and starting from YouTrack 2017.4 on, the only supported authentication method.
+
+How to generate a permanent token is explained [on this Jetbrains page](https://www.jetbrains.com/help/youtrack/standalone/Manage-Permanent-Token.html).
+
+
+## API Login / Cookie based auth (not supported in newer YouTrack versions)
+
+Provide your username and password to authenticate with YouTrack.
 
 * **YouTrack URL** - This is where your YouTrack instance is installed. Example: If you can access your YouTrack dashboard via `https://issues.mycompany.com/dashboard` then you need to enter `https://issues.mycompany.com` into this field
 * **Username** - This is your personal YouTrack login. Make sure this value is set to the **exact** value, that you can see in your YouTrack user profile under "Login"
