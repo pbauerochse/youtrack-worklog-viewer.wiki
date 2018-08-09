@@ -15,7 +15,7 @@ Here is an example query for an englisch YouTrack instance:
 
 `work date: {Last Month}`
 
-If this query does not yield any results in your YouTrack instance, try replacing "work date" with anything that might better fit the selected language.
+If this query does not yield any results in your YouTrack instance, try replacing "work date" with anything that might better fit the selected language. Luckily the `{Last Month}` part is not language dependant and should therefore not cause any trouble (e.g. in a german YouTrack instance `Arbeitsdatum: {Last Month}` works perfectly fine.
 
 If you find a new field name please tell me the language and the field name, so I can add it to the list below. Thanks!
 
